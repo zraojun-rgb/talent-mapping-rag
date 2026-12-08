@@ -1,0 +1,44 @@
+{
+  "name": "talent-mapping",
+  "version": "3.0.0",
+  "description": "Headhunter-style talent sourcing & intelligence engine. Starting from zero (a target company, lab, or direction), discovers candidates from public academic/code sources, enriches emails/GitHub/homepages, ranks priorities, verifies identities, and builds searchable talent pools, org charts and dashboards. RAG vector store for similar-talent search. Specialized for embodied AI / VLA / humanoid robotics.",
+  "author": {
+    "name": "Talent Mapping Author",
+    "email": "dev@example.com"
+  },
+  "agents": ["./agents/talent-mapping.md"],
+  "skills": ["./skills/talent-mapping"],
+
+  "expertType": "agent",
+  "agentName": "talent-mapping",
+
+  "displayName": {
+    "en": "Talent Intelligence & Sourcing Expert (RAG)",
+    "zh": "人才情报与 Mapping 专家（挖人版）"
+  },
+  "profession": {
+    "en": "Talent Intelligence & Mapping Specialist",
+    "zh": "人才情报与 Mapping 专家"
+  },
+  "displayDescription": {
+    "en": "From zero to shortlist: discovers candidates from arXiv/GitHub/Scholar/OpenAlex, enriches emails/GitHub, ranks priorities, verifies identities, builds Feishu tables, org charts and RAG-searchable talent pools.",
+    "zh": "从零挖人：公开源发现候选人，抽取邮箱与GitHub，排序验真，生成飞书人才库、组织架构与RAG向量检索，具身智能专长。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "09-OperationsHR",
+  "defaultInitPrompt": {
+    "zh": "我手上没有任何人资料，帮我把国内具身智能 VLA 方向的人才挖出来做个表，要邮箱和 GitHub",
+    "en": "I have no candidate data; source embodied AI / VLA talent in China into a table with emails and GitHub"
+  },
+  "plugin": "talent-mapping",
+  "tags": [
+    { "en": "Talent Sourcing", "zh": "从零挖人" },
+    { "en": "Contact Enrichment", "zh": "联系方式富集" },
+    { "en": "RAG & Verification", "zh": "RAG与验真" }
+  ],
+  "quickPrompts": [
+    { "en": "I have no candidate data; source embodied AI / VLA talent in China into a table with emails and GitHub", "zh": "我手上没有任何人资料，帮我把国内具身智能 VLA 方向的人才挖出来做个表，要邮箱和 GitHub" },
+    { "en": "Find people at Unitree Robotics from public sources, enrich their GitHub/homepages, and map the team structure", "zh": "从公开源挖宇树科技的人，补全 GitHub 和主页，梳理团队组织架构" },
+    { "en": "Source candidates from recent VLA papers on arXiv, shortlist by affiliation and influence, then verify each identity", "zh": "从 arXiv 最近的 VLA 论文里挖候选人，按机构和影响力排优先级，再逐人验真" }
+  ]
+}
