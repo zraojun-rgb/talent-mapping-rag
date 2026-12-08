@@ -1,0 +1,6 @@
+Li Ming
+Email: liming@example.com
+GitHub: https://github.com/liming
+Phone: 13800138000
+PhD in Robotics, Tsinghua University. Research: VLA, diffusion policy, embodied AI.
+Skills: PyTorch, ROS2, SLAM, Isaac Sim.
