@@ -1,0 +1,9 @@
+# 核心脚本（rag_store.py / resume_ingest.py / org_map.py）仅用 Python 标准库，零依赖。
+# 以下为可选增强，不安装也能用全部核心功能。
+
+# 更强的简历 PDF 文本抽取（扫描件仍需 OCR）
+pdfplumber>=0.11
+pypdf>=5.0
+
+# 真语义向量（默认用内置 hash 向量；装了它可用 --backend sbert）
+sentence-transformers>=3.0
