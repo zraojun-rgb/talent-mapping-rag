@@ -1,0 +1,11 @@
+{
+  "name": "talent-mapping-marketplace",
+  "description": "Marketplace hosting the RAG-enhanced Talent Intelligence & Mapping expert/skill. Add this repo as a marketplace, install the plugin, then mention the skill name in any prompt.",
+  "plugins": [
+    {
+      "name": "talent-mapping",
+      "source": "./plugins/talent-mapping",
+      "description": "Headhunter-style talent sourcing from zero: discovers candidates from public arXiv/GitHub/Scholar/OpenAlex, enriches emails/GitHub/homepages, ranks and verifies, builds Feishu talent pools and org charts with RAG vector search. Specialized for embodied AI / VLA / humanoid robotics."
+    }
+  ]
+}
