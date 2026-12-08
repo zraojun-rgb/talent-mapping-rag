@@ -1,0 +1,14 @@
+[1/3] 获取 GitHub 用户 ...
+      用户: zraojun-rgb
+[2/3] 确保仓库 zraojun-rgb/talent-mapping-rag 存在 ...
+      仓库已存在，复用: https://github.com/zraojun-rgb/talent-mapping-rag
+[3/3] 上传 26 个文件（分支 main）...
+  [1/26] OK  .codebuddy-plugin/marketplace.json
+  [2/26] OK  .gitignore
+  [3/26] OK  README.md
+  [4/26] OK  examples/README.md
+  [5/26] OK  examples/p.json
+  [6/26] OK  examples/resume.txt
+  [7/26] OK  plugins/talent-mapping/.codebuddy-plugin/plugin.json
+  [8/26] OK  plugins/talent-mapping/agents/talent-mapping.md
+  [9/26] OK  plugins/talent-mapping/avatars/expert.png
