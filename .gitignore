@@ -9,3 +9,5 @@ venv/
 examples/people.json
 examples/org*.json
 .DS_Store
+
+*.log
